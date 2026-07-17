@@ -1,0 +1,12 @@
+{
+  "model_name": "sign_language_recognition",
+  "format": "onnx",
+  "fp32_model": "/Users/gauravkapoor/accessibility-ai/ai/exports/sign_language_fp32.onnx",
+  "int8_model": "/Users/gauravkapoor/accessibility-ai/ai/exports/sign_language_int8.onnx",
+  "num_classes": 263,
+  "parity_passed": true,
+  "onnx_runtime_passed": true,
+  "top1_match": true,
+  "max_abs_diff": 3.814697265625e-06,
+  "tolerance": 1e-05
+}

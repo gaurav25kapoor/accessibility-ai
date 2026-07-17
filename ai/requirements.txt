@@ -1,0 +1,17 @@
+mediapipe
+opencv-python
+numpy
+pandas
+matplotlib
+scikit-learn
+tqdm
+
+torch
+torchvision
+
+onnx
+onnxruntime
+tensorboard
+
+jupyter
+ipykernel

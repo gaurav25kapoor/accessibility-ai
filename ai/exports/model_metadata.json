@@ -1,0 +1,19 @@
+{
+  "model_name": "sign_language_recognition",
+  "format": "onnx",
+  "num_classes": 263,
+  "input_shape": [
+    1,
+    30,
+    258
+  ],
+  "output_shape": [
+    1,
+    263
+  ],
+  "labels_path": "labels.json",
+  "preprocessing_config_path": "preprocessing_config.json",
+  "training_config_path": "/Users/gauravkapoor/accessibility-ai/ai/reports/training_config.json",
+  "onnx_path": "/Users/gauravkapoor/accessibility-ai/ai/exports/sign_language_fp32.onnx",
+  "model_size_bytes": 8466855
+}

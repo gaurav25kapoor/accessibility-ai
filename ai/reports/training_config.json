@@ -1,0 +1,76 @@
+{
+  "paths": {
+    "root_dir": "/Users/gauravkapoor/accessibility-ai/ai"
+  },
+  "splits": {
+    "train_ratio": 0.7,
+    "val_ratio": 0.15,
+    "test_ratio": 0.15
+  },
+  "model": {
+    "input_size": 258,
+    "sequence_length": 30,
+    "lstm_hidden_size_1": 256,
+    "lstm_hidden_size_2": 128,
+    "attention_heads": 4,
+    "mlp_hidden_size": 256,
+    "dropout": 0.3,
+    "num_classes": 263
+  },
+  "training": {
+    "batch_size": 32,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "epochs": 30,
+    "early_stopping_patience": 15,
+    "gradient_clip_norm": 1.0,
+    "num_workers": 4,
+    "pin_memory": false,
+    "persistent_workers": false,
+    "mixed_precision": false,
+    "gradient_accumulation_steps": 1,
+    "warmup_epochs": 5,
+    "scheduler": "cosine",
+    "use_ema": true,
+    "ema_decay": 0.999,
+    "checkpoint_averaging": 3,
+    "deterministic": false,
+    "lr_finder": false,
+    "lr_finder_steps": 100,
+    "seed": 42,
+    "device": "cpu"
+  },
+  "balancing": {
+    "strategy": "weighted_sampler",
+    "max_undersample_per_class": null
+  },
+  "augmentation": {
+    "enabled": false,
+    "gaussian_noise_std": 0.005,
+    "temporal_shift_max": 2,
+    "frame_dropout_rate": 0.03,
+    "random_mask_rate": 0.01
+  },
+  "evaluation": {
+    "top_k": [
+      1,
+      3,
+      5
+    ],
+    "confidence_bins": 10,
+    "hard_example_count": 25
+  },
+  "export": {
+    "opset_version": 17,
+    "parity_atol": 1e-05,
+    "dynamic_batch": true
+  },
+  "inference": {
+    "top_k": 5
+  },
+  "logging": {
+    "write_tensorboard": true,
+    "write_csv": true,
+    "write_reports": true
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "maximum_absolute_error": 3.814697265625e-06,
+  "threshold": 1e-05,
+  "passed": true,
+  "pytorch_top1": 174,
+  "onnx_top1": 174,
+  "onnx_latency_ms": {
+    "average": 1.0963900400000082,
+    "p95": 1.5206167999999292
+  }
+}

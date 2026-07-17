@@ -1,0 +1,21 @@
+{
+  "opset_version": 17,
+  "providers_validated": [
+    "CPUExecutionProvider"
+  ],
+  "parity_atol": 1e-05,
+  "maximum_absolute_error": 3.814697265625e-06,
+  "fp32_size_bytes": 8466855,
+  "int8_size_bytes": 2171505,
+  "int8_top1": 174,
+  "browser_compatibility": {
+    "status": "metadata_ready",
+    "required_checks": [
+      "feature_order",
+      "normalization",
+      "padding",
+      "sampling",
+      "sequence_length"
+    ]
+  }
+}

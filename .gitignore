@@ -39,3 +39,21 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+# AI datasets
+ai/dataset/
+ai/dataset_v2/
+
+# Dependencies
+node_modules/
+
+# Python
+.venv/
+venv/
+__pycache__/
+
+# Training artifacts
+ai/logs/
+ai/runs/
+
+# OS
+.DS_Store

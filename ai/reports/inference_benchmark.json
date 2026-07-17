@@ -1,0 +1,22 @@
+{
+  "fp32": {
+    "model_size_bytes": 8248916,
+    "average_latency_ms": 1.1169133900000183,
+    "p95_latency_ms": 1.6563993999999969,
+    "fps": 895.324569436833,
+    "memory_delta_bytes": 12976128
+  },
+  "int8": {
+    "model_size_bytes": 2116377,
+    "average_latency_ms": 0.7287104600000015,
+    "p95_latency_ms": 1.136547599999993,
+    "fps": 1372.2871495490788,
+    "memory_delta_bytes": 0
+  },
+  "input_shape": [
+    1,
+    30,
+    258
+  ],
+  "provider": "CPUExecutionProvider"
+}

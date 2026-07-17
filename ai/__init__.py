@@ -1,0 +1,1 @@
+"""Accessibility AI Python package."""
