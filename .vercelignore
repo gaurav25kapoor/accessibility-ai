@@ -1,9 +1,9 @@
 # Dependencies and local build output
-node_modules/
-.next/
-out/
-build/
-coverage/
+/node_modules
+/.next
+/out
+/build
+/coverage
 
 # Local environment and cache files
 .env*
@@ -14,6 +14,6 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# Python ML training repository & datasets (not used by deployed web app)
-ai/
-val.parquet
+# Python ML training repository & datasets (root-anchored so lib/ai is NOT ignored)
+/ai
+/val.parquet
