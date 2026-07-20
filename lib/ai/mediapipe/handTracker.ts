@@ -17,7 +17,7 @@ async function chooseModelAsset(candidates: string[]) {
       if (resp.ok) return url;
       const r = await fetch(url, { headers: { Range: "bytes=0-0" }, cache: "no-store" });
       if (r.ok || r.status === 206) return url;
-    } catch (_err) {
+    } catch {
       // ignore and try next
     }
   }

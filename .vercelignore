@@ -1,0 +1,19 @@
+# Dependencies and local build output
+node_modules/
+.next/
+out/
+build/
+coverage/
+
+# Local environment and cache files
+.env*
+.DS_Store
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Python ML training repository & datasets (not used by deployed web app)
+ai/
+val.parquet

@@ -12,6 +12,17 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Non-application artifacts that otherwise make `npm run lint` crawl
+    // generated bundles, Python environments, datasets, and model exports.
+    "node_modules/**",
+    "public/ort/**",
+    "ai/.venv/**",
+    "ai/dataset/**",
+    "ai/dataset_v2/**",
+    "ai/models/**",
+    "ai/exports/**",
+    "ai/runs/**",
+    "ai/logs/**",
   ]),
 ]);
 

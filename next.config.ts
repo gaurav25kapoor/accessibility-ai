@@ -48,7 +48,9 @@ try {
 
 const nextConfig: NextConfig = {
   // Silence the "webpack config without turbopack config" error in Next.js 16.
-  turbopack: {},
+  turbopack: {
+    root: process.cwd(),
+  },
 
   // ── Security headers ───────────────────────────────────────────────────────
   // COOP + COEP are required to unlock SharedArrayBuffer, which ONNX Runtime

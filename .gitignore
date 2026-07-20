@@ -54,6 +54,9 @@ __pycache__/
 # Training artifacts
 ai/logs/
 ai/runs/
+ai/models/
+ai/exports/
+val.parquet
 
 # OS
 .DS_Store
